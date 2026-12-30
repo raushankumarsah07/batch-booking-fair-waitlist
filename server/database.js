@@ -23,8 +23,19 @@ export function openDatabase(path = ':memory:', courses = batches) {
     if (user_version !== 0) throw new Error('Unsupported database version')
     db.exec(readFileSync(new URL('../migrations/001-bookings.sql', import.meta.url), 'utf8'))
     const insert = db.prepare('INSERT INTO batches VALUES (?,?,?,?,?,?,?,?,?)')
-    courses.forEach((b, i) => insert.run(b.id, b.name, b.venue, JSON.stringify(b.days),
-      b.starts, b.ends, b.places, b.monthly_fee_inr, i))
+    courses.forEach((b, i) =>
+      insert.run(
+        b.id,
+        b.name,
+        b.venue,
+        JSON.stringify(b.days),
+        b.starts,
+        b.ends,
+        b.places,
+        b.monthly_fee_inr,
+        i
+      )
+    )
   })
   return db
 }
