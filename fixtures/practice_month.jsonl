@@ -1,0 +1,420 @@
+{"at":"2026-10-26T02:16:56+05:30","action":"join","batch":"KB2","phone":"0000000001","result":"member"}
+{"at":"2026-10-26T02:36:00+05:30","action":"join","batch":"KB4","phone":"0000000002","result":"member"}
+{"at":"2026-10-26T04:42:59+05:30","action":"join","batch":"KB4","phone":"0000000003","result":"member"}
+{"at":"2026-10-26T06:53:53+05:30","action":"join","batch":"KB4","phone":"0000000004","result":"member"}
+{"at":"2026-10-26T07:48:39+05:30","action":"leave","batch":"KB4","phone":"+91 00000 00004","result":"left"}
+{"at":"2026-10-26T09:24:30+05:30","action":"join","batch":"KB2","phone":"00000000005","result":"member"}
+{"at":"2026-10-26T10:31:42+05:30","action":"join","batch":"KB2","phone":"00000000004","result":"member"}
+{"at":"2026-10-26T10:42:08+05:30","action":"join","batch":"KB5","phone":"00000-00006","result":"member"}
+{"at":"2026-10-26T12:20:28+05:30","action":"join","batch":"KB2","phone":"+91 00000 00007","result":"member"}
+{"at":"2026-10-26T18:40:47+05:30","action":"join","batch":"KB5","phone":"+91 00000 00008","result":"member"}
+{"at":"2026-10-26T19:17:34+05:30","action":"pay","batch":"KB2","phone":"0000000005","month":"2026-10","result":"paid"}
+{"at":"2026-10-26T22:12:37+05:30","action":"pay","batch":"KB2","phone":"0000000004","month":"2026-10","result":"paid"}
+{"at":"2026-10-26T22:47:07+05:30","action":"join","batch":"KB6","phone":"00000000009","result":"member"}
+{"at":"2026-10-26T23:00:31+05:30","action":"join","batch":"KB3","phone":"0000000010","result":"member"}
+{"at":"2026-10-27T00:55:54+05:30","action":"join","batch":"KB4","phone":"+91 00000 00011","result":"member"}
+{"at":"2026-10-27T02:16:41+05:30","action":"join","batch":"KB3","phone":"0000000012","result":"member"}
+{"at":"2026-10-27T03:34:08+05:30","action":"join","batch":"KB2","phone":"0000000013","result":"member"}
+{"at":"2026-10-27T05:17:48+05:30","action":"join","batch":"KB6","phone":"+91 00000 00014","result":"member"}
+{"at":"2026-10-27T06:52:06+05:30","action":"join","batch":"KB3","phone":"00000000015","result":"member"}
+{"at":"2026-10-27T07:45:56+05:30","action":"leave","batch":"KB3","phone":"00000-00015","result":"left"}
+{"at":"2026-10-27T08:46:00+05:30","action":"join","batch":"KB6","phone":"00000-00004","result":"member"}
+{"at":"2026-10-27T08:46:44+05:30","action":"join","batch":"KB1","phone":"0000000016","result":"member"}
+{"at":"2026-10-27T10:40:53+05:30","action":"join","batch":"KB3","phone":"0000000017","result":"member"}
+{"at":"2026-10-27T11:49:21+05:30","action":"join","batch":"KB5","phone":"+91 00000 00018","result":"member"}
+{"at":"2026-10-27T12:13:43+05:30","action":"pay","batch":"KB4","phone":"00000-00011","month":"2026-10","result":"paid"}
+{"at":"2026-10-27T12:33:26+05:30","action":"join","batch":"KB4","phone":"0000000005","result":"time_clash"}
+{"at":"2026-10-27T14:03:36+05:30","action":"join","batch":"KB5","phone":"00000-00019","result":"member"}
+{"at":"2026-10-27T16:23:33+05:30","action":"join","batch":"KB2","phone":"0000000020","result":"member"}
+{"at":"2026-10-27T17:31:13+05:30","action":"pay","batch":"KB3","phone":"00000-00010","month":"2026-10","result":"paid"}
+{"at":"2026-10-27T19:19:22+05:30","action":"join","batch":"KB6","phone":"0000000021","result":"member"}
+{"at":"2026-10-27T22:04:55+05:30","action":"join","batch":"KB4","phone":"00000000022","result":"member"}
+{"at":"2026-10-28T03:51:15+05:30","action":"pay","batch":"KB6","phone":"0000000021","month":"2026-10","result":"paid"}
+{"at":"2026-10-28T04:01:20+05:30","action":"join","batch":"KB4","phone":"0000000023","result":"member"}
+{"at":"2026-10-28T04:08:40+05:30","action":"join","batch":"KB1","phone":"00000-00024","result":"member"}
+{"at":"2026-10-28T08:36:07+05:30","action":"join","batch":"KB6","phone":"00000-00025","result":"member"}
+{"at":"2026-10-28T08:58:39+05:30","action":"join","batch":"KB3","phone":"0000000026","result":"member"}
+{"at":"2026-10-28T10:12:44+05:30","action":"join","batch":"KB3","phone":"00000000005","result":"member"}
+{"at":"2026-10-28T14:18:40+05:30","action":"join","batch":"KB6","phone":"0000000027","result":"member"}
+{"at":"2026-10-28T15:37:53+05:30","action":"join","batch":"KB1","phone":"0000000001","result":"member"}
+{"at":"2026-10-28T17:56:01+05:30","action":"join","batch":"KB1","phone":"00000-00028","result":"member"}
+{"at":"2026-10-28T18:22:39+05:30","action":"join","batch":"KB4","phone":"00000-00029","result":"member"}
+{"at":"2026-10-28T19:21:14+05:30","action":"join","batch":"KB5","phone":"00000000030","result":"member"}
+{"at":"2026-10-28T19:23:46+05:30","action":"join","batch":"KB1","phone":"+91 00000 00031","result":"member"}
+{"at":"2026-10-28T20:03:20+05:30","action":"join","batch":"KB6","phone":"0000000032","result":"member"}
+{"at":"2026-10-28T20:58:42+05:30","action":"join","batch":"KB4","phone":"00000000013","result":"time_clash"}
+{"at":"2026-10-28T21:26:18+05:30","action":"join","batch":"KB4","phone":"0000000028","result":"member"}
+{"at":"2026-10-29T02:37:29+05:30","action":"join","batch":"KB4","phone":"00000000033","result":"member"}
+{"at":"2026-10-29T03:16:25+05:30","action":"join","batch":"KB1","phone":"0000000034","result":"member"}
+{"at":"2026-10-29T03:18:14+05:30","action":"pay","batch":"KB4","phone":"0000000022","month":"2026-10","result":"paid"}
+{"at":"2026-10-29T07:14:06+05:30","action":"pay","batch":"KB6","phone":"00000000004","month":"2026-10","result":"paid"}
+{"at":"2026-10-29T08:11:27+05:30","action":"join","batch":"KB4","phone":"00000-00035","result":"member"}
+{"at":"2026-10-29T10:30:23+05:30","action":"leave","batch":"KB5","phone":"0000000006","result":"left"}
+{"at":"2026-10-29T11:09:41+05:30","action":"join","batch":"KB5","phone":"0000000001","result":"member"}
+{"at":"2026-10-29T11:29:31+05:30","action":"join","batch":"KB5","phone":"+91 00000 00017","result":"member"}
+{"at":"2026-10-29T13:15:11+05:30","action":"join","batch":"KB2","phone":"00000000036","result":"member"}
+{"at":"2026-10-29T14:55:48+05:30","action":"join","batch":"KB3","phone":"00000-00037","result":"member"}
+{"at":"2026-10-29T14:59:26+05:30","action":"join","batch":"KB2","phone":"+91 00000 00038","result":"member"}
+{"at":"2026-10-29T16:53:38+05:30","action":"accept","batch":"KB5","phone":"+91 00000 00037","result":"no_offer"}
+{"at":"2026-10-29T18:09:36+05:30","action":"accept","batch":"KB6","phone":"00000-00039","result":"no_offer"}
+{"at":"2026-10-29T23:36:45+05:30","action":"join","batch":"KB4","phone":"0000000040","result":"member"}
+{"at":"2026-10-30T03:49:22+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00011","month":"2026-10","result":"already_paid"}
+{"at":"2026-10-30T03:52:43+05:30","action":"join","batch":"KB1","phone":"0000000029","result":"member"}
+{"at":"2026-10-30T05:10:09+05:30","action":"pay","batch":"KB2","phone":"0000000038","month":"2026-10","result":"paid"}
+{"at":"2026-10-30T05:22:12+05:30","action":"pay","batch":"KB2","phone":"0000000013","month":"2026-10","result":"paid"}
+{"at":"2026-10-30T05:22:30+05:30","action":"join","batch":"KB6","phone":"0000000019","result":"member"}
+{"at":"2026-10-30T08:00:44+05:30","action":"join","batch":"KB6","phone":"0000000017","result":"member"}
+{"at":"2026-10-30T09:47:32+05:30","action":"join","batch":"KB2","phone":"0000000041","result":"member"}
+{"at":"2026-10-30T11:22:53+05:30","action":"accept","batch":"KB4","phone":"0000000042","result":"no_offer"}
+{"at":"2026-10-30T18:38:21+05:30","action":"leave","batch":"KB3","phone":"00000-00010","result":"left"}
+{"at":"2026-10-30T20:28:33+05:30","action":"pay","batch":"KB1","phone":"0000000029","month":"2026-10","result":"paid"}
+{"at":"2026-10-30T20:57:50+05:30","action":"join","batch":"KB1","phone":"0000000006","result":"member"}
+{"at":"2026-10-30T21:12:42+05:30","action":"join","batch":"KB4","phone":"00000-00023","result":"already_in"}
+{"at":"2026-10-30T23:15:22+05:30","action":"join","batch":"KB3","phone":"00000000043","result":"member"}
+{"at":"2026-10-31T00:27:51+05:30","action":"join","batch":"KB5","phone":"0000000044","result":"member"}
+{"at":"2026-10-31T03:21:47+05:30","action":"leave","batch":"KB2","phone":"+91 00000 00007","result":"left"}
+{"at":"2026-10-31T04:53:26+05:30","action":"accept","batch":"KB4","phone":"00000000024","result":"no_offer"}
+{"at":"2026-10-31T06:17:09+05:30","action":"pay","batch":"KB4","phone":"00000000040","month":"2026-10","result":"paid"}
+{"at":"2026-10-31T08:34:56+05:30","action":"pay","batch":"KB5","phone":"0000000001","month":"2026-10","result":"paid"}
+{"at":"2026-10-31T10:45:27+05:30","action":"accept","batch":"KB6","phone":"+91 00000 00045","result":"no_offer"}
+{"at":"2026-10-31T11:39:10+05:30","action":"leave","batch":"KB6","phone":"0000000004","result":"left"}
+{"at":"2026-10-31T13:41:44+05:30","action":"join","batch":"KB3","phone":"00000000038","result":"member"}
+{"at":"2026-10-31T15:21:11+05:30","action":"join","batch":"KB3","phone":"0000000046","result":"member"}
+{"at":"2026-10-31T16:28:20+05:30","action":"pay","batch":"KB3","phone":"00000000026","month":"2026-10","result":"paid"}
+{"at":"2026-10-31T16:42:44+05:30","action":"join","batch":"KB6","phone":"0000000047","result":"member"}
+{"at":"2026-10-31T17:09:38+05:30","action":"leave","batch":"KB3","phone":"00000-00043","result":"left"}
+{"at":"2026-10-31T17:50:33+05:30","action":"join","batch":"KB1","phone":"00000-00048","result":"member"}
+{"at":"2026-10-31T18:28:29+05:30","action":"join","batch":"KB3","phone":"00000-00047","result":"member"}
+{"at":"2026-10-31T23:41:11+05:30","action":"join","batch":"KB6","phone":"0000000035","result":"member"}
+{"at":"2026-10-31T23:51:13+05:30","action":"join","batch":"KB3","phone":"00000000047","result":"already_in"}
+{"at":"2026-11-01T04:00:21+05:30","action":"accept","batch":"KB5","phone":"00000-00049","result":"no_offer"}
+{"at":"2026-11-01T04:20:57+05:30","action":"pay","batch":"KB3","phone":"0000000038","month":"2026-11","result":"paid"}
+{"at":"2026-11-01T04:44:26+05:30","action":"pay","batch":"KB2","phone":"0000000001","month":"2026-11","result":"paid"}
+{"at":"2026-11-01T05:09:14+05:30","action":"pay","batch":"KB1","phone":"+91 00000 00034","month":"2026-11","result":"paid"}
+{"at":"2026-11-01T07:44:18+05:30","action":"join","batch":"KB1","phone":"00000000022","result":"member"}
+{"at":"2026-11-01T08:50:59+05:30","action":"leave","batch":"KB3","phone":"+91 00000 00005","result":"left"}
+{"at":"2026-11-01T09:51:19+05:30","action":"join","batch":"KB5","phone":"00000000046","result":"member"}
+{"at":"2026-11-01T09:58:25+05:30","action":"pay","batch":"KB6","phone":"00000000032","month":"2026-11","result":"paid"}
+{"at":"2026-11-01T11:25:01+05:30","action":"leave","batch":"KB2","phone":"00000000004","result":"left"}
+{"at":"2026-11-01T12:26:07+05:30","action":"pay","batch":"KB1","phone":"0000000006","month":"2026-11","result":"paid"}
+{"at":"2026-11-01T12:28:48+05:30","action":"join","batch":"KB6","phone":"0000000030","result":"member"}
+{"at":"2026-11-01T13:13:08+05:30","action":"join","batch":"KB6","phone":"0000000050","result":"member"}
+{"at":"2026-11-01T13:21:55+05:30","action":"leave","batch":"KB2","phone":"00000000020","result":"left"}
+{"at":"2026-11-01T16:17:19+05:30","action":"accept","batch":"KB5","phone":"00000000047","result":"no_offer"}
+{"at":"2026-11-02T02:26:54+05:30","action":"leave","batch":"KB4","phone":"00000-00002","result":"left"}
+{"at":"2026-11-02T06:53:50+05:30","action":"pay","batch":"KB6","phone":"0000000025","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T08:08:23+05:30","action":"pay","batch":"KB6","phone":"0000000032","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-02T10:23:35+05:30","action":"pay","batch":"KB6","phone":"00000-00019","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T12:27:17+05:30","action":"pay","batch":"KB4","phone":"0000000033","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T12:51:42+05:30","action":"pay","batch":"KB2","phone":"0000000036","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T13:21:02+05:30","action":"join","batch":"KB3","phone":"00000-00026","result":"already_in"}
+{"at":"2026-11-02T14:35:42+05:30","action":"pay","batch":"KB2","phone":"0000000041","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T15:55:38+05:30","action":"join","batch":"KB3","phone":"00000000051","result":"member"}
+{"at":"2026-11-02T16:33:28+05:30","action":"pay","batch":"KB3","phone":"+91 00000 00038","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-02T17:21:28+05:30","action":"pay","batch":"KB3","phone":"00000000046","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T17:25:39+05:30","action":"join","batch":"KB1","phone":"0000000052","result":"member"}
+{"at":"2026-11-02T18:14:29+05:30","action":"pay","batch":"KB4","phone":"0000000040","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T18:56:07+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00022","month":"2026-11","result":"paid"}
+{"at":"2026-11-02T19:06:43+05:30","action":"join","batch":"KB2","phone":"00000000053","result":"member"}
+{"at":"2026-11-02T22:03:33+05:30","action":"pay","batch":"KB4","phone":"00000-00033","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-03T00:47:12+05:30","action":"join","batch":"KB6","phone":"0000000014","result":"already_in"}
+{"at":"2026-11-03T01:47:08+05:30","action":"pay","batch":"KB6","phone":"00000-00027","month":"2026-11","result":"paid"}
+{"at":"2026-11-03T02:30:42+05:30","action":"join","batch":"KB6","phone":"0000000054","result":"member"}
+{"at":"2026-11-03T02:33:25+05:30","action":"join","batch":"KB1","phone":"0000000021","result":"member"}
+{"at":"2026-11-03T07:13:38+05:30","action":"pay","batch":"KB1","phone":"00000000024","month":"2026-11","result":"paid"}
+{"at":"2026-11-03T10:15:25+05:30","action":"pay","batch":"KB6","phone":"00000000027","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-03T13:33:33+05:30","action":"pay","batch":"KB6","phone":"0000000032","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-03T15:28:40+05:30","action":"leave","batch":"KB4","phone":"0000000033","result":"left"}
+{"at":"2026-11-03T20:03:15+05:30","action":"pay","batch":"KB3","phone":"00000-00017","month":"2026-11","result":"paid"}
+{"at":"2026-11-03T20:07:46+05:30","action":"join","batch":"KB6","phone":"00000-00055","result":"member"}
+{"at":"2026-11-03T21:40:54+05:30","action":"leave","batch":"KB1","phone":"00000000001","result":"left"}
+{"at":"2026-11-03T22:27:26+05:30","action":"leave","batch":"KB1","phone":"0000000024","result":"left"}
+{"at":"2026-11-03T22:40:49+05:30","action":"pay","batch":"KB5","phone":"0000000018","month":"2026-11","result":"paid"}
+{"at":"2026-11-03T23:45:01+05:30","action":"pay","batch":"KB6","phone":"0000000032","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-04T01:03:49+05:30","action":"pay","batch":"KB5","phone":"0000000017","month":"2026-11","result":"paid"}
+{"at":"2026-11-04T03:25:41+05:30","action":"leave","batch":"KB1","phone":"0000000048","result":"left"}
+{"at":"2026-11-04T04:10:10+05:30","action":"leave","batch":"KB1","phone":"00000-00029","result":"left"}
+{"at":"2026-11-04T05:30:10+05:30","action":"join","batch":"KB4","phone":"00000000056","result":"member"}
+{"at":"2026-11-04T09:27:12+05:30","action":"leave","batch":"KB2","phone":"00000000038","result":"left"}
+{"at":"2026-11-04T12:11:52+05:30","action":"join","batch":"KB5","phone":"0000000057","result":"waiting_1"}
+{"at":"2026-11-04T16:16:37+05:30","action":"pay","batch":"KB2","phone":"0000000036","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-04T19:18:41+05:30","action":"pay","batch":"KB1","phone":"00000000021","month":"2026-11","result":"paid"}
+{"at":"2026-11-04T19:41:04+05:30","action":"join","batch":"KB4","phone":"00000000025","result":"member"}
+{"at":"2026-11-04T19:43:04+05:30","action":"pay","batch":"KB5","phone":"00000000030","month":"2026-11","result":"paid"}
+{"at":"2026-11-05T04:22:13+05:30","action":"pay","batch":"KB5","phone":"00000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-05T06:30:38+05:30","action":"join","batch":"KB6","phone":"0000000031","result":"waiting_1"}
+{"at":"2026-11-05T06:47:21+05:30","action":"join","batch":"KB1","phone":"+91 00000 00058","result":"member"}
+{"at":"2026-11-05T09:33:14+05:30","action":"pay","batch":"KB5","phone":"00000000018","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-05T10:51:39+05:30","action":"pay","batch":"KB2","phone":"0000000005","month":"2026-11","result":"paid"}
+{"at":"2026-11-05T16:10:49+05:30","action":"pay","batch":"KB1","phone":"00000000021","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-05T16:16:23+05:30","action":"leave","batch":"KB1","phone":"00000000034","result":"left"}
+{"at":"2026-11-05T16:41:43+05:30","action":"leave","batch":"KB6","phone":"0000000047","result":"left"}
+{"at":"2026-11-05T17:36:20+05:30","action":"pay","batch":"KB1","phone":"0000000052","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T00:14:55+05:30","action":"pay","batch":"KB6","phone":"0000000021","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T02:42:35+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00001","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-06T06:17:40+05:30","action":"leave","batch":"KB4","phone":"0000000035","result":"left"}
+{"at":"2026-11-06T06:25:51+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00003","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T06:56:20+05:30","action":"pay","batch":"KB6","phone":"00000-00050","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T09:28:41+05:30","action":"pay","batch":"KB2","phone":"0000000013","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T10:41:25+05:30","action":"join","batch":"KB3","phone":"0000000059","result":"waiting_1"}
+{"at":"2026-11-06T11:51:36+05:30","action":"accept","batch":"KB6","phone":"+91 00000 00031","result":"member"}
+{"at":"2026-11-06T13:16:42+05:30","action":"pay","batch":"KB1","phone":"0000000028","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T14:20:41+05:30","action":"pay","batch":"KB1","phone":"00000000016","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T14:38:01+05:30","action":"pay","batch":"KB3","phone":"00000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-06T15:37:37+05:30","action":"pay","batch":"KB4","phone":"00000000022","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-06T18:55:37+05:30","action":"join","batch":"KB5","phone":"0000000019","result":"already_in"}
+{"at":"2026-11-06T21:47:16+05:30","action":"pay","batch":"KB6","phone":"00000000021","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-06T21:53:30+05:30","action":"pay","batch":"KB5","phone":"00000000018","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-06T22:00:10+05:30","action":"pay","batch":"KB6","phone":"+91 00000 00032","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-06T22:18:31+05:30","action":"pay","batch":"KB1","phone":"00000000058","month":"2026-11","result":"paid"}
+{"at":"2026-11-06T22:44:28+05:30","action":"join","batch":"KB4","phone":"00000000060","result":"member"}
+{"at":"2026-11-07T04:39:42+05:30","action":"pay","batch":"KB6","phone":"0000000054","month":"2026-11","result":"paid"}
+{"at":"2026-11-07T05:22:28+05:30","action":"pay","batch":"KB6","phone":"00000000030","month":"2026-11","result":"paid"}
+{"at":"2026-11-07T05:26:32+05:30","action":"accept","batch":"KB6","phone":"0000000061","result":"no_offer"}
+{"at":"2026-11-07T06:12:45+05:30","action":"join","batch":"KB5","phone":"+91 00000 00008","result":"already_in"}
+{"at":"2026-11-07T08:07:49+05:30","action":"leave","batch":"KB6","phone":"00000-00014","result":"left"}
+{"at":"2026-11-07T09:25:25+05:30","action":"leave","batch":"KB3","phone":"0000000037","result":"left"}
+{"at":"2026-11-07T09:59:44+05:30","action":"join","batch":"KB6","phone":"0000000062","result":"member"}
+{"at":"2026-11-07T10:16:29+05:30","action":"accept","batch":"KB3","phone":"0000000059","result":"member"}
+{"at":"2026-11-07T10:34:41+05:30","action":"pay","batch":"KB6","phone":"0000000031","month":"2026-11","result":"paid"}
+{"at":"2026-11-07T10:37:09+05:30","action":"join","batch":"KB1","phone":"0000000024","result":"member"}
+{"at":"2026-11-07T10:48:26+05:30","action":"leave","batch":"KB2","phone":"0000000041","result":"left"}
+{"at":"2026-11-07T11:25:36+05:30","action":"join","batch":"KB3","phone":"0000000006","result":"waiting_1"}
+{"at":"2026-11-07T13:24:56+05:30","action":"pay","batch":"KB6","phone":"00000000031","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-07T14:05:55+05:30","action":"pay","batch":"KB3","phone":"00000-00038","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-07T14:29:28+05:30","action":"leave","batch":"KB4","phone":"00000000040","result":"left"}
+{"at":"2026-11-07T15:23:17+05:30","action":"leave","batch":"KB4","phone":"0000000003","result":"left"}
+{"at":"2026-11-07T16:30:54+05:30","action":"join","batch":"KB3","phone":"00000000044","result":"waiting_2"}
+{"at":"2026-11-07T20:42:52+05:30","action":"pay","batch":"KB1","phone":"00000-00052","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-07T21:18:52+05:30","action":"leave","batch":"KB1","phone":"0000000022","result":"left"}
+{"at":"2026-11-07T22:01:06+05:30","action":"leave","batch":"KB6","phone":"0000000032","result":"left"}
+{"at":"2026-11-07T22:31:42+05:30","action":"pay","batch":"KB6","phone":"00000-00055","month":"2026-11","result":"paid"}
+{"at":"2026-11-08T03:12:22+05:30","action":"accept","batch":"KB3","phone":"0000000006","result":"member"}
+{"at":"2026-11-08T05:44:57+05:30","action":"join","batch":"KB3","phone":"00000-00039","result":"member"}
+{"at":"2026-11-08T06:33:56+05:30","action":"accept","batch":"KB3","phone":"00000000044","result":"member"}
+{"at":"2026-11-08T08:26:39+05:30","action":"pay","batch":"KB3","phone":"00000000038","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-08T09:44:42+05:30","action":"pay","batch":"KB5","phone":"0000000018","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-08T09:56:14+05:30","action":"leave","batch":"KB3","phone":"0000000051","result":"left"}
+{"at":"2026-11-08T13:10:10+05:30","action":"join","batch":"KB1","phone":"0000000039","result":"member"}
+{"at":"2026-11-08T15:47:05+05:30","action":"accept","batch":"KB5","phone":"0000000057","result":"member"}
+{"at":"2026-11-08T17:09:39+05:30","action":"leave","batch":"KB3","phone":"+91 00000 00044","result":"left"}
+{"at":"2026-11-08T17:51:11+05:30","action":"pay","batch":"KB5","phone":"00000-00030","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-08T19:45:23+05:30","action":"leave","batch":"KB2","phone":"00000000013","result":"left"}
+{"at":"2026-11-08T21:00:42+05:30","action":"pay","batch":"KB6","phone":"00000-00021","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-08T21:33:39+05:30","action":"pay","batch":"KB1","phone":"0000000039","month":"2026-11","result":"paid"}
+{"at":"2026-11-08T22:07:46+05:30","action":"pay","batch":"KB2","phone":"00000-00053","month":"2026-11","result":"paid"}
+{"at":"2026-11-09T01:31:17+05:30","action":"pay","batch":"KB6","phone":"0000000050","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T02:47:01+05:30","action":"pay","batch":"KB6","phone":"0000000030","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T04:35:54+05:30","action":"pay","batch":"KB5","phone":"00000000046","month":"2026-11","result":"paid"}
+{"at":"2026-11-09T04:37:53+05:30","action":"join","batch":"KB4","phone":"00000000052","result":"member"}
+{"at":"2026-11-09T05:09:05+05:30","action":"pay","batch":"KB3","phone":"0000000038","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T05:12:13+05:30","action":"join","batch":"KB1","phone":"0000000063","result":"member"}
+{"at":"2026-11-09T07:22:25+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00053","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T08:21:01+05:30","action":"pay","batch":"KB2","phone":"00000-00053","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T12:13:59+05:30","action":"pay","batch":"KB3","phone":"0000000039","month":"2026-11","result":"paid"}
+{"at":"2026-11-09T12:43:09+05:30","action":"join","batch":"KB3","phone":"00000000061","result":"member"}
+{"at":"2026-11-09T12:45:26+05:30","action":"pay","batch":"KB5","phone":"0000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T13:49:18+05:30","action":"pay","batch":"KB6","phone":"0000000050","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T18:21:51+05:30","action":"join","batch":"KB2","phone":"+91 00000 00030","result":"member"}
+{"at":"2026-11-09T19:48:32+05:30","action":"pay","batch":"KB5","phone":"+91 00000 00030","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-09T21:02:53+05:30","action":"join","batch":"KB1","phone":"0000000026","result":"member"}
+{"at":"2026-11-09T21:08:52+05:30","action":"leave","batch":"KB5","phone":"0000000018","result":"left"}
+{"at":"2026-11-09T22:06:53+05:30","action":"join","batch":"KB1","phone":"0000000037","result":"member"}
+{"at":"2026-11-09T22:14:48+05:30","action":"join","batch":"KB2","phone":"00000-00047","result":"member"}
+{"at":"2026-11-09T23:14:34+05:30","action":"pay","batch":"KB1","phone":"0000000024","month":"2026-11","result":"paid"}
+{"at":"2026-11-10T00:22:32+05:30","action":"pay","batch":"KB3","phone":"0000000061","month":"2026-11","result":"paid"}
+{"at":"2026-11-10T01:48:37+05:30","action":"pay","batch":"KB1","phone":"0000000028","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T02:17:43+05:30","action":"pay","batch":"KB3","phone":"00000-00061","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T08:53:57+05:30","action":"pay","batch":"KB1","phone":"00000-00037","month":"2026-11","result":"paid"}
+{"at":"2026-11-10T09:09:46+05:30","action":"pay","batch":"KB3","phone":"00000000039","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T11:21:18+05:30","action":"pay","batch":"KB6","phone":"0000000062","month":"2026-11","result":"paid"}
+{"at":"2026-11-10T14:14:21+05:30","action":"pay","batch":"KB1","phone":"+91 00000 00006","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T15:25:58+05:30","action":"pay","batch":"KB6","phone":"00000000050","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T15:35:35+05:30","action":"pay","batch":"KB5","phone":"0000000046","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T16:06:02+05:30","action":"join","batch":"KB4","phone":"0000000019","result":"member"}
+{"at":"2026-11-10T17:52:51+05:30","action":"join","batch":"KB2","phone":"00000000064","result":"member"}
+{"at":"2026-11-10T18:17:01+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00001","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-10T18:30:20+05:30","action":"accept","batch":"KB1","phone":"+91 00000 00065","result":"no_offer"}
+{"at":"2026-11-10T19:03:01+05:30","action":"pay","batch":"KB2","phone":"00000000047","month":"2026-11","result":"paid"}
+{"at":"2026-11-10T19:05:39+05:30","action":"accept","batch":"KB1","phone":"0000000066","result":"no_offer"}
+{"at":"2026-11-10T19:49:38+05:30","action":"leave","batch":"KB4","phone":"0000000056","result":"left"}
+{"at":"2026-11-11T01:02:39+05:30","action":"pay","batch":"KB1","phone":"00000-00016","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-11T01:43:35+05:30","action":"join","batch":"KB2","phone":"0000000057","result":"member"}
+{"at":"2026-11-11T06:35:52+05:30","action":"join","batch":"KB2","phone":"0000000030","result":"already_in"}
+{"at":"2026-11-11T08:01:51+05:30","action":"join","batch":"KB5","phone":"+91 00000 00030","result":"already_in"}
+{"at":"2026-11-11T08:31:38+05:30","action":"pay","batch":"KB6","phone":"0000000062","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-11T11:02:49+05:30","action":"join","batch":"KB4","phone":"+91 00000 00038","result":"member"}
+{"at":"2026-11-11T13:46:48+05:30","action":"leave","batch":"KB1","phone":"0000000063","result":"left"}
+{"at":"2026-11-11T14:18:23+05:30","action":"pay","batch":"KB6","phone":"0000000054","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-11T16:05:59+05:30","action":"accept","batch":"KB4","phone":"0000000009","result":"no_offer"}
+{"at":"2026-11-11T16:58:31+05:30","action":"pay","batch":"KB3","phone":"00000000039","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-11T17:29:36+05:30","action":"join","batch":"KB1","phone":"+91 00000 00067","result":"member"}
+{"at":"2026-11-11T18:28:58+05:30","action":"join","batch":"KB6","phone":"+91 00000 00005","result":"member"}
+{"at":"2026-11-11T21:02:49+05:30","action":"pay","batch":"KB2","phone":"0000000030","month":"2026-11","result":"paid"}
+{"at":"2026-11-11T21:43:04+05:30","action":"leave","batch":"KB1","phone":"+91 00000 00026","result":"left"}
+{"at":"2026-11-11T21:51:21+05:30","action":"leave","batch":"KB5","phone":"+91 00000 00030","result":"left"}
+{"at":"2026-11-12T00:35:57+05:30","action":"pay","batch":"KB6","phone":"0000000005","month":"2026-11","result":"paid"}
+{"at":"2026-11-12T04:22:46+05:30","action":"pay","batch":"KB2","phone":"0000000053","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-12T04:52:20+05:30","action":"pay","batch":"KB4","phone":"0000000025","month":"2026-11","result":"paid"}
+{"at":"2026-11-12T05:35:29+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00047","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-12T07:03:22+05:30","action":"pay","batch":"KB6","phone":"+91 00000 00031","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-12T07:47:01+05:30","action":"leave","batch":"KB4","phone":"0000000038","result":"left"}
+{"at":"2026-11-12T08:50:37+05:30","action":"pay","batch":"KB1","phone":"0000000052","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-12T22:06:51+05:30","action":"pay","batch":"KB2","phone":"00000000053","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-13T00:22:42+05:30","action":"leave","batch":"KB4","phone":"00000-00052","result":"left"}
+{"at":"2026-11-13T00:25:30+05:30","action":"leave","batch":"KB3","phone":"+91 00000 00061","result":"left"}
+{"at":"2026-11-13T01:18:51+05:30","action":"pay","batch":"KB3","phone":"0000000059","month":"2026-11","result":"paid"}
+{"at":"2026-11-13T01:48:55+05:30","action":"join","batch":"KB6","phone":"0000000013","result":"member"}
+{"at":"2026-11-13T02:54:26+05:30","action":"pay","batch":"KB1","phone":"0000000024","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-13T04:17:18+05:30","action":"pay","batch":"KB3","phone":"00000-00006","month":"2026-11","result":"paid"}
+{"at":"2026-11-13T06:44:38+05:30","action":"join","batch":"KB6","phone":"00000000068","result":"member"}
+{"at":"2026-11-13T09:22:06+05:30","action":"pay","batch":"KB1","phone":"00000000067","month":"2026-11","result":"paid"}
+{"at":"2026-11-13T18:35:12+05:30","action":"leave","batch":"KB1","phone":"0000000021","result":"left"}
+{"at":"2026-11-13T19:10:24+05:30","action":"leave","batch":"KB6","phone":"+91 00000 00030","result":"left"}
+{"at":"2026-11-13T19:21:55+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00064","month":"2026-11","result":"paid"}
+{"at":"2026-11-13T19:45:36+05:30","action":"leave","batch":"KB1","phone":"00000-00006","result":"left"}
+{"at":"2026-11-13T21:28:33+05:30","action":"leave","batch":"KB1","phone":"+91 00000 00039","result":"left"}
+{"at":"2026-11-13T21:48:42+05:30","action":"join","batch":"KB3","phone":"00000-00069","result":"member"}
+{"at":"2026-11-13T22:30:41+05:30","action":"pay","batch":"KB1","phone":"00000000037","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-13T22:54:00+05:30","action":"pay","batch":"KB3","phone":"00000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-13T23:04:59+05:30","action":"pay","batch":"KB6","phone":"0000000025","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-14T00:12:20+05:30","action":"accept","batch":"KB1","phone":"0000000065","result":"no_offer"}
+{"at":"2026-11-14T01:44:17+05:30","action":"pay","batch":"KB3","phone":"0000000046","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-14T05:06:28+05:30","action":"join","batch":"KB6","phone":"00000-00002","result":"member"}
+{"at":"2026-11-14T11:39:22+05:30","action":"leave","batch":"KB3","phone":"0000000006","result":"left"}
+{"at":"2026-11-14T12:34:56+05:30","action":"join","batch":"KB6","phone":"0000000032","result":"member"}
+{"at":"2026-11-14T13:02:41+05:30","action":"pay","batch":"KB1","phone":"00000-00052","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-14T16:17:20+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00047","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-14T16:17:43+05:30","action":"pay","batch":"KB6","phone":"00000-00013","month":"2026-11","result":"paid"}
+{"at":"2026-11-14T17:31:27+05:30","action":"join","batch":"KB1","phone":"+91 00000 00029","result":"member"}
+{"at":"2026-11-14T20:21:20+05:30","action":"pay","batch":"KB1","phone":"00000000029","month":"2026-11","result":"paid"}
+{"at":"2026-11-14T22:08:58+05:30","action":"accept","batch":"KB2","phone":"0000000070","result":"no_offer"}
+{"at":"2026-11-15T00:16:10+05:30","action":"pay","batch":"KB3","phone":"0000000046","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-15T02:44:58+05:30","action":"pay","batch":"KB3","phone":"0000000038","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-15T14:10:59+05:30","action":"pay","batch":"KB5","phone":"0000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-15T14:48:57+05:30","action":"join","batch":"KB5","phone":"+91 00000 00048","result":"member"}
+{"at":"2026-11-15T15:54:56+05:30","action":"leave","batch":"KB6","phone":"0000000068","result":"left"}
+{"at":"2026-11-15T16:34:43+05:30","action":"leave","batch":"KB1","phone":"00000000052","result":"left"}
+{"at":"2026-11-15T18:22:16+05:30","action":"pay","batch":"KB6","phone":"0000000021","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-15T19:13:14+05:30","action":"join","batch":"KB2","phone":"0000000007","result":"member"}
+{"at":"2026-11-15T21:58:04+05:30","action":"pay","batch":"KB6","phone":"00000-00002","month":"2026-11","result":"paid"}
+{"at":"2026-11-15T23:47:10+05:30","action":"pay","batch":"KB3","phone":"0000000059","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-16T00:04:48+05:30","action":"pay","batch":"KB6","phone":"0000000032","month":"2026-11","result":"paid"}
+{"at":"2026-11-16T05:17:34+05:30","action":"leave","batch":"KB1","phone":"00000-00016","result":"left"}
+{"at":"2026-11-16T06:01:19+05:30","action":"accept","batch":"KB6","phone":"+91 00000 00071","result":"no_offer"}
+{"at":"2026-11-16T09:43:22+05:30","action":"join","batch":"KB3","phone":"0000000072","result":"member"}
+{"at":"2026-11-16T12:37:52+05:30","action":"leave","batch":"KB6","phone":"0000000062","result":"left"}
+{"at":"2026-11-16T14:47:30+05:30","action":"join","batch":"KB3","phone":"0000000021","result":"member"}
+{"at":"2026-11-16T17:16:10+05:30","action":"pay","batch":"KB6","phone":"00000-00025","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-16T21:00:11+05:30","action":"join","batch":"KB3","phone":"0000000067","result":"waiting_1"}
+{"at":"2026-11-16T22:50:01+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00064","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-16T23:37:15+05:30","action":"join","batch":"KB2","phone":"00000-00038","result":"member"}
+{"at":"2026-11-17T05:31:17+05:30","action":"pay","batch":"KB6","phone":"00000-00021","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-17T07:06:17+05:30","action":"leave","batch":"KB6","phone":"00000000013","result":"left"}
+{"at":"2026-11-17T13:15:35+05:30","action":"pay","batch":"KB5","phone":"00000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-17T13:35:48+05:30","action":"pay","batch":"KB3","phone":"00000000059","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-17T19:15:20+05:30","action":"pay","batch":"KB4","phone":"0000000022","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T01:31:20+05:30","action":"join","batch":"KB2","phone":"0000000013","result":"waiting_1"}
+{"at":"2026-11-18T05:07:26+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00053","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T06:09:51+05:30","action":"join","batch":"KB1","phone":"+91 00000 00073","result":"member"}
+{"at":"2026-11-18T06:23:03+05:30","action":"leave","batch":"KB2","phone":"0000000030","result":"left"}
+{"at":"2026-11-18T06:42:10+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00019","month":"2026-11","result":"paid"}
+{"at":"2026-11-18T06:48:22+05:30","action":"pay","batch":"KB2","phone":"00000000007","month":"2026-11","result":"paid"}
+{"at":"2026-11-18T07:26:08+05:30","action":"pay","batch":"KB2","phone":"0000000038","month":"2026-11","result":"paid"}
+{"at":"2026-11-18T09:04:44+05:30","action":"pay","batch":"KB2","phone":"0000000007","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T11:48:55+05:30","action":"accept","batch":"KB2","phone":"+91 00000 00013","result":"member"}
+{"at":"2026-11-18T13:27:53+05:30","action":"join","batch":"KB1","phone":"+91 00000 00028","result":"already_in"}
+{"at":"2026-11-18T13:55:06+05:30","action":"pay","batch":"KB3","phone":"+91 00000 00039","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T14:24:15+05:30","action":"pay","batch":"KB2","phone":"0000000005","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T16:15:19+05:30","action":"join","batch":"KB2","phone":"00000000046","result":"waiting_1"}
+{"at":"2026-11-18T18:43:36+05:30","action":"pay","batch":"KB2","phone":"00000000036","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T19:51:35+05:30","action":"pay","batch":"KB1","phone":"00000-00037","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-18T19:54:33+05:30","action":"pay","batch":"KB6","phone":"0000000019","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T01:22:10+05:30","action":"pay","batch":"KB6","phone":"+91 00000 00019","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T02:08:06+05:30","action":"pay","batch":"KB2","phone":"00000000038","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T02:44:58+05:30","action":"pay","batch":"KB5","phone":"00000-00057","month":"2026-11","result":"paid"}
+{"at":"2026-11-19T05:46:27+05:30","action":"leave","batch":"KB2","phone":"+91 00000 00064","result":"left"}
+{"at":"2026-11-19T05:51:34+05:30","action":"leave","batch":"KB2","phone":"00000000001","result":"left"}
+{"at":"2026-11-19T08:19:10+05:30","action":"pay","batch":"KB2","phone":"0000000036","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T09:06:09+05:30","action":"pay","batch":"KB3","phone":"0000000072","month":"2026-11","result":"paid"}
+{"at":"2026-11-19T09:26:48+05:30","action":"join","batch":"KB6","phone":"+91 00000 00062","result":"member"}
+{"at":"2026-11-19T09:53:04+05:30","action":"pay","batch":"KB1","phone":"+91 00000 00067","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T11:27:10+05:30","action":"pay","batch":"KB4","phone":"0000000019","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T14:42:32+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00025","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T15:45:23+05:30","action":"pay","batch":"KB5","phone":"00000-00057","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-19T17:10:38+05:30","action":"pay","batch":"KB2","phone":"00000-00013","month":"2026-11","result":"paid"}
+{"at":"2026-11-19T21:31:50+05:30","action":"join","batch":"KB3","phone":"+91 00000 00043","result":"waiting_2"}
+{"at":"2026-11-19T23:36:06+05:30","action":"accept","batch":"KB2","phone":"0000000046","result":"member"}
+{"at":"2026-11-20T01:54:26+05:30","action":"pay","batch":"KB1","phone":"00000-00024","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-20T08:05:34+05:30","action":"pay","batch":"KB4","phone":"00000-00060","month":"2026-11","result":"paid"}
+{"at":"2026-11-20T11:38:25+05:30","action":"join","batch":"KB2","phone":"0000000029","result":"member"}
+{"at":"2026-11-20T14:18:36+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00025","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-20T17:07:27+05:30","action":"join","batch":"KB3","phone":"0000000070","result":"waiting_3"}
+{"at":"2026-11-20T19:15:59+05:30","action":"pay","batch":"KB6","phone":"0000000032","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-20T19:25:50+05:30","action":"leave","batch":"KB6","phone":"00000-00031","result":"left"}
+{"at":"2026-11-20T20:08:34+05:30","action":"join","batch":"KB5","phone":"0000000002","result":"member"}
+{"at":"2026-11-20T21:34:22+05:30","action":"pay","batch":"KB6","phone":"0000000021","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T00:12:09+05:30","action":"pay","batch":"KB1","phone":"0000000037","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T00:16:56+05:30","action":"pay","batch":"KB1","phone":"00000-00029","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T01:00:04+05:30","action":"pay","batch":"KB1","phone":"00000000024","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T03:31:34+05:30","action":"pay","batch":"KB2","phone":"00000000047","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T04:32:23+05:30","action":"join","batch":"KB3","phone":"0000000074","result":"waiting_4"}
+{"at":"2026-11-21T05:29:09+05:30","action":"join","batch":"KB6","phone":"00000-00075","result":"member"}
+{"at":"2026-11-21T06:33:12+05:30","action":"leave","batch":"KB6","phone":"+91 00000 00002","result":"left"}
+{"at":"2026-11-21T06:47:41+05:30","action":"join","batch":"KB2","phone":"0000000062","result":"waiting_1"}
+{"at":"2026-11-21T08:28:43+05:30","action":"pay","batch":"KB2","phone":"00000000046","month":"2026-11","result":"paid"}
+{"at":"2026-11-21T10:13:14+05:30","action":"pay","batch":"KB3","phone":"00000-00059","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T11:19:19+05:30","action":"join","batch":"KB4","phone":"00000000033","result":"member"}
+{"at":"2026-11-21T12:15:05+05:30","action":"join","batch":"KB5","phone":"+91 00000 00005","result":"member"}
+{"at":"2026-11-21T13:45:11+05:30","action":"pay","batch":"KB4","phone":"00000-00022","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T14:35:38+05:30","action":"leave","batch":"KB2","phone":"+91 00000 00046","result":"left"}
+{"at":"2026-11-21T16:43:45+05:30","action":"pay","batch":"KB3","phone":"+91 00000 00059","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T19:51:13+05:30","action":"accept","batch":"KB2","phone":"00000000062","result":"member"}
+{"at":"2026-11-21T21:31:17+05:30","action":"pay","batch":"KB2","phone":"0000000036","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T21:41:22+05:30","action":"pay","batch":"KB1","phone":"00000000028","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-21T21:45:43+05:30","action":"leave","batch":"KB6","phone":"+91 00000 00019","result":"left"}
+{"at":"2026-11-22T02:58:50+05:30","action":"leave","batch":"KB3","phone":"0000000046","result":"left"}
+{"at":"2026-11-22T04:40:47+05:30","action":"join","batch":"KB1","phone":"00000000076","result":"member"}
+{"at":"2026-11-22T05:26:22+05:30","action":"leave","batch":"KB2","phone":"+91 00000 00036","result":"left"}
+{"at":"2026-11-22T06:42:02+05:30","action":"accept","batch":"KB4","phone":"0000000066","result":"no_offer"}
+{"at":"2026-11-22T07:01:26+05:30","action":"pay","batch":"KB3","phone":"0000000059","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-22T11:14:55+05:30","action":"accept","batch":"KB3","phone":"0000000067","result":"member"}
+{"at":"2026-11-22T13:36:38+05:30","action":"pay","batch":"KB3","phone":"0000000059","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-22T14:21:14+05:30","action":"join","batch":"KB5","phone":"0000000063","result":"member"}
+{"at":"2026-11-22T19:54:51+05:30","action":"pay","batch":"KB6","phone":"00000000055","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-22T20:12:49+05:30","action":"pay","batch":"KB6","phone":"00000-00062","month":"2026-11","result":"paid"}
+{"at":"2026-11-22T20:24:18+05:30","action":"pay","batch":"KB4","phone":"+91 00000 00060","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T00:21:44+05:30","action":"leave","batch":"KB6","phone":"+91 00000 00055","result":"left"}
+{"at":"2026-11-23T00:39:22+05:30","action":"pay","batch":"KB2","phone":"0000000053","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T00:40:20+05:30","action":"leave","batch":"KB5","phone":"0000000002","result":"left"}
+{"at":"2026-11-23T01:47:56+05:30","action":"pay","batch":"KB1","phone":"0000000028","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T02:39:52+05:30","action":"leave","batch":"KB1","phone":"0000000024","result":"left"}
+{"at":"2026-11-23T03:06:27+05:30","action":"leave","batch":"KB6","phone":"0000000025","result":"left"}
+{"at":"2026-11-23T03:22:45+05:30","action":"pay","batch":"KB5","phone":"00000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T06:27:51+05:30","action":"leave","batch":"KB4","phone":"0000000019","result":"left"}
+{"at":"2026-11-23T07:36:58+05:30","action":"join","batch":"KB3","phone":"00000-00052","result":"waiting_4"}
+{"at":"2026-11-23T12:22:30+05:30","action":"pay","batch":"KB1","phone":"00000000029","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T14:09:23+05:30","action":"leave","batch":"KB6","phone":"00000000021","result":"left"}
+{"at":"2026-11-23T14:16:30+05:30","action":"leave","batch":"KB1","phone":"00000-00037","result":"left"}
+{"at":"2026-11-23T16:01:46+05:30","action":"leave","batch":"KB6","phone":"+91 00000 00050","result":"left"}
+{"at":"2026-11-23T16:44:25+05:30","action":"accept","batch":"KB1","phone":"0000000069","result":"no_offer"}
+{"at":"2026-11-23T17:02:07+05:30","action":"pay","batch":"KB5","phone":"0000000017","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T17:20:42+05:30","action":"pay","batch":"KB6","phone":"00000000075","month":"2026-11","result":"paid"}
+{"at":"2026-11-23T18:26:21+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00005","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-23T23:23:40+05:30","action":"join","batch":"KB4","phone":"00000-00063","result":"member"}
+{"at":"2026-11-24T02:44:55+05:30","action":"join","batch":"KB4","phone":"+91 00000 00051","result":"member"}
+{"at":"2026-11-24T02:49:15+05:30","action":"pay","batch":"KB5","phone":"0000000048","month":"2026-11","result":"paid"}
+{"at":"2026-11-24T03:25:07+05:30","action":"join","batch":"KB3","phone":"00000000018","result":"waiting_5"}
+{"at":"2026-11-24T03:58:26+05:30","action":"leave","batch":"KB5","phone":"00000000048","result":"left"}
+{"at":"2026-11-24T05:19:40+05:30","action":"leave","batch":"KB2","phone":"+91 00000 00005","result":"left"}
+{"at":"2026-11-24T05:31:05+05:30","action":"join","batch":"KB5","phone":"0000000001","result":"member"}
+{"at":"2026-11-24T07:10:44+05:30","action":"pay","batch":"KB1","phone":"0000000029","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-24T08:08:44+05:30","action":"join","batch":"KB4","phone":"00000000026","result":"member"}
+{"at":"2026-11-24T08:24:22+05:30","action":"pay","batch":"KB1","phone":"00000000058","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-24T09:28:02+05:30","action":"join","batch":"KB6","phone":"00000-00011","result":"member"}
+{"at":"2026-11-24T13:54:41+05:30","action":"leave","batch":"KB5","phone":"00000000005","result":"left"}
+{"at":"2026-11-24T15:56:48+05:30","action":"pay","batch":"KB6","phone":"00000000011","month":"2026-11","result":"paid"}
+{"at":"2026-11-24T16:47:54+05:30","action":"join","batch":"KB3","phone":"0000000019","result":"waiting_6"}
+{"at":"2026-11-24T17:14:52+05:30","action":"pay","batch":"KB2","phone":"+91 00000 00007","month":"2026-11","result":"already_paid"}
+{"at":"2026-11-24T21:49:09+05:30","action":"join","batch":"KB6","phone":"0000000044","result":"member"}
+{"at":"2026-11-24T23:21:31+05:30","action":"pay","batch":"KB6","phone":"00000-00011","month":"2026-11","result":"already_paid"}

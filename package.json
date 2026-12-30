@@ -11,7 +11,9 @@
     "build": "vite build",
     "test": "node --test test/*.test.js",
     "test:load": "node scripts/concurrency.js",
-    "test:ui": "npm run build && playwright test"
+    "test:ui": "npm run build && playwright test",
+    "demo": "npm run build && node server/start.js --demo",
+    "replay": "node scripts/replay.js"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^6.0.2",

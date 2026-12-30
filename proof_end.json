@@ -1,0 +1,592 @@
+{
+  "at": "2026-12-29T23:25:43+05:30",
+  "batches": [
+    {
+      "id": "KB1",
+      "name": "Cricket beginners",
+      "venue": "Vijay Nagar",
+      "days": [
+        "Mon",
+        "Wed",
+        "Fri"
+      ],
+      "starts": "06:30",
+      "ends": "07:30",
+      "places": 12,
+      "monthly_fee_inr": 1800,
+      "free": 5,
+      "members": [
+        {
+          "phone": "0000000094",
+          "name": null,
+          "joinedAt": "2026-12-08T14:58:20+05:30",
+          "status": "member",
+          "memberSince": "2026-12-08T14:58:20+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000154",
+          "name": null,
+          "joinedAt": "2026-12-20T21:53:39+05:30",
+          "status": "member",
+          "memberSince": "2026-12-20T21:53:39+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000097",
+          "name": null,
+          "joinedAt": "2026-12-21T18:43:13+05:30",
+          "status": "member",
+          "memberSince": "2026-12-21T18:43:13+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000131",
+          "name": null,
+          "joinedAt": "2026-12-24T02:39:02+05:30",
+          "status": "member",
+          "memberSince": "2026-12-24T02:39:02+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000078",
+          "name": null,
+          "joinedAt": "2026-12-25T02:09:25+05:30",
+          "status": "member",
+          "memberSince": "2026-12-25T02:09:25+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000135",
+          "name": null,
+          "joinedAt": "2026-12-29T09:30:20+05:30",
+          "status": "member",
+          "memberSince": "2026-12-29T09:30:20+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000161",
+          "name": null,
+          "joinedAt": "2026-12-29T21:30:46+05:30",
+          "status": "member",
+          "memberSince": "2026-12-29T21:30:46+05:30",
+          "paid": false
+        }
+      ],
+      "waiting": [],
+      "offers": []
+    },
+    {
+      "id": "KB2",
+      "name": "Cricket beginners",
+      "venue": "Vijay Nagar",
+      "days": [
+        "Mon",
+        "Wed",
+        "Fri"
+      ],
+      "starts": "17:00",
+      "ends": "18:00",
+      "places": 10,
+      "monthly_fee_inr": 1800,
+      "free": 5,
+      "members": [
+        {
+          "phone": "0000000136",
+          "name": null,
+          "joinedAt": "2026-12-10T11:53:43+05:30",
+          "status": "member",
+          "memberSince": "2026-12-10T11:53:43+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000078",
+          "name": null,
+          "joinedAt": "2026-12-14T21:31:40+05:30",
+          "status": "member",
+          "memberSince": "2026-12-14T21:31:40+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000102",
+          "name": null,
+          "joinedAt": "2026-12-20T10:24:19+05:30",
+          "status": "member",
+          "memberSince": "2026-12-20T10:24:19+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000129",
+          "name": null,
+          "joinedAt": "2026-12-23T00:30:23+05:30",
+          "status": "member",
+          "memberSince": "2026-12-23T00:30:23+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000085",
+          "name": null,
+          "joinedAt": "2026-12-26T19:24:57+05:30",
+          "status": "member",
+          "memberSince": "2026-12-26T19:24:57+05:30",
+          "paid": true
+        }
+      ],
+      "waiting": [],
+      "offers": []
+    },
+    {
+      "id": "KB3",
+      "name": "Cricket seniors",
+      "venue": "Rau",
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "starts": "17:30",
+      "ends": "19:00",
+      "places": 8,
+      "monthly_fee_inr": 2200,
+      "free": 0,
+      "members": [
+        {
+          "phone": "0000000081",
+          "name": null,
+          "joinedAt": "2026-12-01T12:51:50+05:30",
+          "status": "member",
+          "memberSince": "2026-12-01T12:51:50+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000109",
+          "name": null,
+          "joinedAt": "2026-12-01T16:33:24+05:30",
+          "status": "member",
+          "memberSince": "2026-12-01T16:33:24+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000131",
+          "name": null,
+          "joinedAt": "2026-12-04T04:51:04+05:30",
+          "status": "member",
+          "memberSince": "2026-12-04T04:51:04+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000143",
+          "name": null,
+          "joinedAt": "2026-12-10T20:02:43+05:30",
+          "status": "member",
+          "memberSince": "2026-12-13T02:45:34+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000132",
+          "name": null,
+          "joinedAt": "2026-12-10T20:18:54+05:30",
+          "status": "member",
+          "memberSince": "2026-12-13T21:39:19+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000149",
+          "name": null,
+          "joinedAt": "2026-12-17T04:24:53+05:30",
+          "status": "member",
+          "memberSince": "2026-12-21T23:37:27+05:30",
+          "paid": true
+        }
+      ],
+      "waiting": [
+        {
+          "phone": "0000000152",
+          "name": null,
+          "joinedAt": "2026-12-19T04:27:44+05:30",
+          "status": "waiting",
+          "position": 1
+        },
+        {
+          "phone": "0000000125",
+          "name": null,
+          "joinedAt": "2026-12-19T16:53:08+05:30",
+          "status": "waiting",
+          "position": 2
+        },
+        {
+          "phone": "0000000095",
+          "name": null,
+          "joinedAt": "2026-12-21T14:21:23+05:30",
+          "status": "waiting",
+          "position": 3
+        },
+        {
+          "phone": "0000000155",
+          "name": null,
+          "joinedAt": "2026-12-22T11:37:37+05:30",
+          "status": "waiting",
+          "position": 4
+        },
+        {
+          "phone": "0000000156",
+          "name": null,
+          "joinedAt": "2026-12-22T14:34:36+05:30",
+          "status": "waiting",
+          "position": 5
+        },
+        {
+          "phone": "0000000128",
+          "name": null,
+          "joinedAt": "2026-12-23T23:06:02+05:30",
+          "status": "waiting",
+          "position": 6
+        },
+        {
+          "phone": "0000000141",
+          "name": null,
+          "joinedAt": "2026-12-24T08:45:29+05:30",
+          "status": "waiting",
+          "position": 7
+        },
+        {
+          "phone": "0000000159",
+          "name": null,
+          "joinedAt": "2026-12-26T06:08:16+05:30",
+          "status": "waiting",
+          "position": 8
+        },
+        {
+          "phone": "0000000096",
+          "name": null,
+          "joinedAt": "2026-12-28T11:19:20+05:30",
+          "status": "waiting",
+          "position": 9
+        }
+      ],
+      "offers": [
+        {
+          "phone": "0000000150",
+          "name": null,
+          "joinedAt": "2026-12-17T18:12:42+05:30",
+          "status": "offered",
+          "expiresAt": "2026-12-30T10:38:49+05:30"
+        },
+        {
+          "phone": "0000000123",
+          "name": null,
+          "joinedAt": "2026-12-18T05:21:23+05:30",
+          "status": "offered",
+          "expiresAt": "2026-12-30T13:52:33+05:30"
+        }
+      ]
+    },
+    {
+      "id": "KB4",
+      "name": "Football juniors",
+      "venue": "Rau",
+      "days": [
+        "Mon",
+        "Wed"
+      ],
+      "starts": "17:30",
+      "ends": "18:30",
+      "places": 10,
+      "monthly_fee_inr": 1600,
+      "free": 0,
+      "members": [
+        {
+          "phone": "0000000099",
+          "name": null,
+          "joinedAt": "2026-11-30T09:57:32+05:30",
+          "status": "member",
+          "memberSince": "2026-11-30T09:57:32+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000098",
+          "name": null,
+          "joinedAt": "2026-12-02T06:10:55+05:30",
+          "status": "member",
+          "memberSince": "2026-12-02T06:10:55+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000112",
+          "name": null,
+          "joinedAt": "2026-12-02T10:51:20+05:30",
+          "status": "member",
+          "memberSince": "2026-12-02T10:51:20+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000138",
+          "name": null,
+          "joinedAt": "2026-12-06T22:28:22+05:30",
+          "status": "member",
+          "memberSince": "2026-12-08T10:24:45+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000144",
+          "name": null,
+          "joinedAt": "2026-12-13T11:22:59+05:30",
+          "status": "member",
+          "memberSince": "2026-12-13T11:22:59+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000139",
+          "name": null,
+          "joinedAt": "2026-12-16T11:22:37+05:30",
+          "status": "member",
+          "memberSince": "2026-12-16T11:22:37+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000131",
+          "name": null,
+          "joinedAt": "2026-12-17T15:40:57+05:30",
+          "status": "member",
+          "memberSince": "2026-12-19T15:19:21+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000151",
+          "name": null,
+          "joinedAt": "2026-12-19T02:14:10+05:30",
+          "status": "member",
+          "memberSince": "2026-12-20T12:46:22+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000094",
+          "name": null,
+          "joinedAt": "2026-12-21T15:43:58+05:30",
+          "status": "member",
+          "memberSince": "2026-12-24T12:07:23+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000152",
+          "name": null,
+          "joinedAt": "2026-12-24T04:34:36+05:30",
+          "status": "member",
+          "memberSince": "2026-12-29T03:53:10+05:30",
+          "paid": false
+        }
+      ],
+      "waiting": [
+        {
+          "phone": "0000000108",
+          "name": null,
+          "joinedAt": "2026-12-26T23:18:37+05:30",
+          "status": "waiting",
+          "position": 1
+        },
+        {
+          "phone": "0000000103",
+          "name": null,
+          "joinedAt": "2026-12-29T00:42:42+05:30",
+          "status": "waiting",
+          "position": 2
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "KB5",
+      "name": "Football evening",
+      "venue": "Palasia",
+      "days": [
+        "Fri",
+        "Sat"
+      ],
+      "starts": "19:00",
+      "ends": "20:00",
+      "places": 8,
+      "monthly_fee_inr": 1700,
+      "free": 0,
+      "members": [
+        {
+          "phone": "0000000101",
+          "name": null,
+          "joinedAt": "2026-11-30T17:04:57+05:30",
+          "status": "member",
+          "memberSince": "2026-11-30T17:04:57+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000102",
+          "name": null,
+          "joinedAt": "2026-12-01T02:14:18+05:30",
+          "status": "member",
+          "memberSince": "2026-12-01T02:14:18+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000128",
+          "name": null,
+          "joinedAt": "2026-12-03T21:29:48+05:30",
+          "status": "member",
+          "memberSince": "2026-12-09T12:31:52+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000085",
+          "name": null,
+          "joinedAt": "2026-12-07T21:49:42+05:30",
+          "status": "member",
+          "memberSince": "2026-12-14T00:18:48+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000135",
+          "name": null,
+          "joinedAt": "2026-12-14T12:56:49+05:30",
+          "status": "member",
+          "memberSince": "2026-12-22T15:18:53+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000091",
+          "name": null,
+          "joinedAt": "2026-12-14T19:42:00+05:30",
+          "status": "member",
+          "memberSince": "2026-12-24T20:23:04+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000125",
+          "name": null,
+          "joinedAt": "2026-12-19T05:38:11+05:30",
+          "status": "member",
+          "memberSince": "2026-12-28T10:34:03+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000155",
+          "name": null,
+          "joinedAt": "2026-12-21T22:52:02+05:30",
+          "status": "member",
+          "memberSince": "2026-12-28T08:58:59+05:30",
+          "paid": true
+        }
+      ],
+      "waiting": [
+        {
+          "phone": "0000000158",
+          "name": null,
+          "joinedAt": "2026-12-25T15:33:40+05:30",
+          "status": "waiting",
+          "position": 1
+        },
+        {
+          "phone": "0000000094",
+          "name": null,
+          "joinedAt": "2026-12-26T09:42:51+05:30",
+          "status": "waiting",
+          "position": 2
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "KB6",
+      "name": "Weekend cricket",
+      "venue": "Rau",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "starts": "07:00",
+      "ends": "08:30",
+      "places": 14,
+      "monthly_fee_inr": 1500,
+      "free": 4,
+      "members": [
+        {
+          "phone": "0000000130",
+          "name": null,
+          "joinedAt": "2026-12-04T04:10:28+05:30",
+          "status": "member",
+          "memberSince": "2026-12-04T04:10:28+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000134",
+          "name": null,
+          "joinedAt": "2026-12-05T10:18:07+05:30",
+          "status": "member",
+          "memberSince": "2026-12-05T10:18:07+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000101",
+          "name": null,
+          "joinedAt": "2026-12-08T01:10:53+05:30",
+          "status": "member",
+          "memberSince": "2026-12-08T01:10:53+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000104",
+          "name": null,
+          "joinedAt": "2026-12-16T23:39:32+05:30",
+          "status": "member",
+          "memberSince": "2026-12-16T23:39:32+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000102",
+          "name": null,
+          "joinedAt": "2026-12-21T11:03:20+05:30",
+          "status": "member",
+          "memberSince": "2026-12-21T11:03:20+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000094",
+          "name": null,
+          "joinedAt": "2026-12-21T17:58:33+05:30",
+          "status": "member",
+          "memberSince": "2026-12-21T17:58:33+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000137",
+          "name": null,
+          "joinedAt": "2026-12-24T02:58:15+05:30",
+          "status": "member",
+          "memberSince": "2026-12-24T02:58:15+05:30",
+          "paid": true
+        },
+        {
+          "phone": "0000000157",
+          "name": null,
+          "joinedAt": "2026-12-25T04:01:42+05:30",
+          "status": "member",
+          "memberSince": "2026-12-25T04:01:42+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000131",
+          "name": null,
+          "joinedAt": "2026-12-28T16:58:28+05:30",
+          "status": "member",
+          "memberSince": "2026-12-28T16:58:28+05:30",
+          "paid": false
+        },
+        {
+          "phone": "0000000150",
+          "name": null,
+          "joinedAt": "2026-12-29T14:38:03+05:30",
+          "status": "member",
+          "memberSince": "2026-12-29T14:38:03+05:30",
+          "paid": false
+        }
+      ],
+      "waiting": [],
+      "offers": []
+    }
+  ]
+}
