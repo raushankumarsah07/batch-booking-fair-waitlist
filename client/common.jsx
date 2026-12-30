@@ -3,7 +3,14 @@ import { X, CalendarDays, Clock3, MapPin, Inbox, ArrowUpRight } from 'lucide-rea
 
 export const title = (b) => b.name.replace(/\b\w/g, (c) => c.toUpperCase())
 export const money = (b) => '₹' + b.monthly_fee_inr.toLocaleString('en-IN')
-export const sport = (b) => (b.name.includes('Football') ? 'Football' : 'Cricket')
+export function groupBySport(courses) {
+  const groups = new Map()
+  for (const batch of courses) {
+    if (!groups.has(batch.sport)) groups.set(batch.sport, [])
+    groups.get(batch.sport).push(batch)
+  }
+  return groups
+}
 export const period = (b) => (Number(b.starts.slice(0, 2)) < 12 ? 'Morning' : 'Evening')
 export const playerName = (p) => p.name || 'Player · ' + p.phone.slice(-4)
 export const dateLabel = (at) =>

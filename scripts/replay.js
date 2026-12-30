@@ -20,7 +20,7 @@ for (const month of ['practice', 'proof']) {
   const lines = readFileSync(join(source, month + '_month.jsonl'), 'utf8')
     .trim()
     .split(/\r?\n/)
-  const db = openDatabase()
+  const db = openDatabase(':memory:', batches)
   const { server, url } = await listen(createBooking(db, { requestClock: true }))
   try {
     const report = [],

@@ -13,31 +13,65 @@ import {
   Clock3,
   ChevronRight,
 } from 'lucide-react'
-import { Empty, Status, Modal, Schedule, money, period, sport, title } from './common'
+import { Empty, Status, Modal, Schedule, money, period, groupBySport, title } from './common'
 
-function SportsIcon({ football }) {
+const symbols = {
+  Cricket: (
+    <>
+      <path d="m3 14 10-10 6 6L9 20a1.4 1.4 0 0 1-2 0l-4-4a1.4 1.4 0 0 1 0-2Zm12-8 4-4 2 2-4 4M5 12l6 6" />
+      <circle cx="18.5" cy="18.5" r="3" />
+    </>
+  ),
+  Football: (
+    <>
+      <circle cx="12" cy="12" r="10" />
+      <path d="m12 7 5 3-2 6H9l-2-6zM12 7V3M7 10 3 9M17 10l4-1M9 16l-2 4M15 16l2 4" />
+    </>
+  ),
+  Badminton: (
+    <g transform="rotate(40 12 12)">
+      <path d="M8.5 16 5 3l3.5 1L12 2l3.5 2L19 3l-3.5 13v2a3.5 3.5 0 0 1-7 0zM8.5 16h7M8 13h8M8.5 4l2 9M15.5 4l-2 9" />
+    </g>
+  ),
+  Basketball: (
+    <g transform="rotate(-33 12 12)">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M2 12h20M12 2v20M5.5 4.5q7 7.5 0 15M18.5 4.5q-7 7.5 0 15" />
+    </g>
+  ),
+  Tennis: (
+    <>
+      <ellipse cx="15.4" cy="8.6" rx="5.5" ry="7.3" transform="rotate(45 15.4 8.6)" />
+      <path d="M9 10 7.7 16.3 14 15M8 16l-5 5M5.8 17.5l-3 3 1 1 3-3" />
+      <circle cx="18.7" cy="19.1" r="2.5" />
+    </>
+  ),
+  Volleyball: (
+    <>
+      <circle cx="12" cy="12" r="10" />
+      {[0, 120, 240].map((angle) => (
+        <path
+          key={angle}
+          transform={'rotate(' + angle + ' 12 12)'}
+          d="M12 12Q8 8 9 2.5M6.1 4Q5 10 9 13.75"
+        />
+      ))}
+    </>
+  ),
+}
+function SportsIcon({ name }) {
+  if (!symbols[name]) return <LayoutGrid />
   return (
     <svg
-      width="18"
-      height="18"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
       strokeWidth="1.75"
       strokeLinejoin="round"
+      strokeLinecap="round"
       aria-hidden="true"
     >
-      {football ? (
-        <>
-          <circle cx="12" cy="12" r="10" />
-          <path d="m12 7 5 3-2 6H9l-2-6zM12 7V3M7 10 3 9M17 10l4-1M9 16l-2 4M15 16l2 4" />
-        </>
-      ) : (
-        <>
-          <path d="m3 14 10-10 6 6L9 20a1.4 1.4 0 0 1-2 0l-4-4a1.4 1.4 0 0 1 0-2Zm12-8 4-4 2 2-4 4M5 12l6 6" />
-          <circle cx="18.5" cy="18.5" r="3" />
-        </>
-      )}
+      {symbols[name]}
     </svg>
   )
 }
@@ -181,18 +215,21 @@ export function Explore({ courses, open }) {
   const [filtering, showFilters] = useState(false)
   const [saved, save] = useState(() => JSON.parse(localStorage.getItem('saved') || '[]'))
   const num = Object.keys(defaults).filter((k) => filters[k] !== defaults[k]).length
-  const order = ['KB1', 'KB4', 'KB2', 'KB3', 'KB5', 'KB6']
-  const visible = courses
-    .filter(
-      (b) =>
-        (active === 'All sports' || sport(b) === active) &&
-        (!filters.saved || saved.includes(b.id)) &&
-        (filters.venue === defaults.venue || b.venue === filters.venue) &&
-        (filters.time === defaults.time || period(b) === filters.time) &&
-        (filters.availability === defaults.availability ||
-          (filters.availability === 'Spots open') === !!b.free)
-    )
-    .sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
+  const groups = groupBySport(courses)
+  // Show each sport once before showing its second session.
+  const sports = [...groups.keys()]
+  const rounds = Math.max(0, ...sports.map((s) => groups.get(s).length))
+  const all = Array.from({ length: rounds }, (_, i) => sports.map((s) => groups.get(s)[i]))
+    .flat()
+    .filter(Boolean)
+  const visible = (groups.get(active) ?? all).filter(
+    (b) =>
+      (!filters.saved || saved.includes(b.id)) &&
+      (filters.venue === defaults.venue || b.venue === filters.venue) &&
+      (filters.time === defaults.time || period(b) === filters.time) &&
+      (filters.availability === defaults.availability ||
+        (filters.availability === 'Spots open') === !!b.free)
+  )
 
   function toggle(id) {
     const next = saved.includes(id) ? saved.filter((x) => x !== id) : [...saved, id]
@@ -205,14 +242,14 @@ export function Explore({ courses, open }) {
       <Banner open={open} />
       <div className="toolbar">
         <div className="row sports">
-          {['All sports', 'Cricket', 'Football'].map((item, i) => (
+          {['All sports', ...sports].map((item) => (
             <button
               key={item}
               className="chip"
               aria-pressed={item === active}
               onClick={() => select(item)}
             >
-              {i === 0 ? <LayoutGrid /> : <SportsIcon football={i === 2} />}
+              <SportsIcon name={item} />
               {item}
             </button>
           ))}

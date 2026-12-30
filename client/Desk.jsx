@@ -9,10 +9,13 @@ import {
   Timer,
   ChevronDown,
 } from 'lucide-react'
-import { Schedule, title, dateLabel, Empty, playerName, money } from './common'
+import { Schedule, title, dateLabel, Empty, playerName, money, groupBySport } from './common'
 
 export default function Desk({ courses, open, at }) {
   const [current, setCurrent] = useState('KB4')
+  const [sport, setSport] = useState('')
+  const groups = groupBySport(courses)
+  const options = groups.get(sport) ?? courses
   const [tab, setTab] = useState('members')
   const [query, search] = useState('')
   const batch = courses.find((b) => b.id === current)
@@ -26,7 +29,12 @@ export default function Desk({ courses, open, at }) {
   )
   const member = tab === 'members',
     offer = tab === 'offers'
+  function filterSport(value) {
+    if (value && value !== batch.sport) changeBatch(groups.get(value)[0].id)
+    setSport(value)
+  }
   function changeBatch(id) {
+    if (sport && courses.find((b) => b.id === id).sport !== sport) setSport('')
     setCurrent(id)
     search('')
     setTab('members')
@@ -49,31 +57,54 @@ export default function Desk({ courses, open, at }) {
       <div className="desk">
         <aside>
           <h3>
-            Batches <small>{courses.length}</small>
+            Batches <small>{options.length}</small>
           </h3>
-          {courses.map((b) => (
-            <button
-              className="course"
-              key={b.id}
-              onClick={() => changeBatch(b.id)}
-              aria-pressed={current === b.id}
-            >
-              <img src={'/art/' + b.id + '.webp'} alt="" />
-              <span>
-                <strong>{title(b)}</strong>
-                <small>
-                  {b.id} · {b.venue} · {b.starts}
-                </small>
-              </span>
-            </button>
-          ))}
+          <select
+            aria-label="Filter batches by sport"
+            className="desk-sport"
+            value={sport}
+            onChange={(e) => filterSport(e.target.value)}
+          >
+            <option value="">All sports</option>
+            {[...groups.keys()].map((name) => (
+              <option key={name} value={name}>
+                {name}
+              </option>
+            ))}
+          </select>
+          <div className="course-list">
+            {options.map((b) => (
+              <button
+                className="course"
+                key={b.id}
+                onClick={() => changeBatch(b.id)}
+                aria-pressed={current === b.id}
+              >
+                <img src={'/art/' + b.id + '.webp'} alt="" />
+                <span>
+                  <strong>{title(b)}</strong>
+                  <small>
+                    {b.id} · {b.venue} · {b.starts}
+                  </small>
+                </span>
+              </button>
+            ))}
+          </div>
         </aside>
         <label className="select-course">
-          <select value={current} onChange={(e) => changeBatch(e.target.value)}>
-            {courses.map((b) => (
-              <option value={b.id} key={b.id}>
-                {b.id} · {title(b)} · {b.starts}
-              </option>
+          <select
+            aria-label="Choose batch"
+            value={current}
+            onChange={(e) => changeBatch(e.target.value)}
+          >
+            {[...groups].map(([name, items]) => (
+              <optgroup key={name} label={name}>
+                {items.map((b) => (
+                  <option value={b.id} key={b.id}>
+                    {b.id} · {title(b)} · {b.starts}
+                  </option>
+                ))}
+              </optgroup>
             ))}
           </select>
           <ChevronDown />

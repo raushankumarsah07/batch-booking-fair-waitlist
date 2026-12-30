@@ -16,3 +16,18 @@ Middle RIGHT: tightly cropped action photo of adult senior cricket batsman weari
 Bottom LEFT: A big crisp white and black football with contemporary patterned panels on artificial green turf in front of white goal with net, blue evening sky and glimmering bright stadium floodlights blurred into bokeh behind it, atmospheric.
 Bottom RIGHT: closeup of polished red stitched cricket ball leaning against light wooden cricket bat lying on textured golden-tan pitch beside three wooden stumps in warm early morning sun with green grass blurred in background.
 Each panel has a SINGLE original true photographic image to use independently. Maintain a perfectly regular two columns three rows grid without gutters.
+
+## Badminton, basketball, tennis and volleyball
+
+The built-in image generation tool created a second catalogue sheet. The eight panels are saved as `public/art/KB7.webp` through `public/art/KB14.webp`.
+
+A high-resolution sports photography contact sheet, near-square landscape 8:7 overall ratio. EXACTLY eight different photographs in a strict grid of TWO equal COLUMNS and FOUR equal ROWS. Each cell wide panorama 2.28:1. Hard straight cuts at x=50 percent and y=25 percent, 50 percent and 75 percent. No gaps or gutters at all, absolutely no frames, typography, words, badges, logos, digits, or watermarks. These are eight separate website card photographs. Very high-end sports gear editorial photos, real tactile textures, rich vibrant color, warm crisp sunlight, cinematic bokeh, dark contrast. Authentic Indian indoor and outdoor coaching locations. No faces. Keep main object centered within each individual photo, explicitly showing the relevant sports equipment, varying the composition and color.
+Top row LEFT: macro low angle white feather shuttlecock with dark green band lying on its side just in front of the black strings of a teal badminton racket on an emerald green indoor badminton court, white painted line and warm window light.
+Top row RIGHT: dynamic mid-air feather badminton shuttlecock about to hit a taut electric-blue badminton racket head, close up on a navy blue indoor court with dramatic deep blue bokeh.
+Second row LEFT: basketball player cropped from knee down wearing vivid red high tops and white socks, large textured orange basketball bouncing midair on varnished wood floor, sunlight from arena windows.
+Second row RIGHT: closeup orange basketball entering a red rim hoop with white net looking up against rich blue sky outdoor sunset, hoop and ball centered in frame.
+Third row LEFT: crisp bright yellow-green tennis ball on red clay with sharp shadow, white baseline, partial tennis racquet beside it.
+Third row RIGHT: action photo of a neon yellow tennis ball and small dust flecks hitting a lime and black racket, cropped athlete's forearm, blurred cool blue outdoor tennis court background.
+Bottom row LEFT: vivid yellow white and blue panel volleyball sitting on wooden sports floor in a softly blurred indoor gym, white net behind, late sun.
+Bottom row RIGHT: bright white orange and teal paneled beach volleyball flying above a black and white volleyball net, warm golden backlit sunset sky, outdoor sand court and out of focus trees, action sports photography.
+The sheet is entirely filled with these eight pictures. No text. Exactly 4 rows x 2 columns.

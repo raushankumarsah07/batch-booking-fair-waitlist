@@ -90,3 +90,48 @@ test('mobile waitlist, held place and acceptance', async ({ page }) => {
   await modal.getByText('My bookings').click()
   await expect(page.getByText('Confirmed')).toBeVisible()
 })
+
+test('all sports have photos and two new sessions each, with filters usable on phones', async ({
+  page,
+}) => {
+  await page.goto('/')
+  const cards = page.getByRole('article')
+  await expect(cards).toHaveCount(14)
+  await expect
+    .poll(() =>
+      page.locator('.photo img').evaluateAll((images) => images.every((i) => i.naturalWidth > 0))
+    )
+    .toBe(true)
+  for (const width of [320, 390, 641, 761, 830, 1021, 1181, 1440]) {
+    await page.setViewportSize({ width, height: 844 })
+    const fits = await page
+      .locator('.toolbar, .toolbar button')
+      .evaluateAll((elements) => elements.every((el) => el.scrollWidth <= el.clientWidth + 1))
+    expect(fits, 'Sport filters at ' + width + 'px').toBeTruthy()
+  }
+  await page.setViewportSize({ width: 390, height: 844 })
+  for (const sport of ['Badminton', 'Basketball', 'Tennis', 'Volleyball']) {
+    await page.getByRole('button', { name: sport, exact: true }).click()
+    await expect(cards).toHaveCount(2)
+    for (const card of await cards.all()) await expect(card).toContainText(sport)
+  }
+})
+
+test('book badminton and find that player on the desk by sport and batch', async ({ page }) => {
+  await page.goto('/')
+  const modal = page.getByRole('dialog')
+  await page.getByRole('button', { name: 'Badminton', exact: true }).click()
+  await page.getByText('Book spot').click()
+  await page.getByLabel('Player name').fill('Badminton Tester')
+  await page.getByLabel('Phone number').fill('0000000927')
+  await modal.getByText('Confirm booking').click()
+  await modal.getByText('My bookings').click()
+  await expect(page.getByText('Badminton Basics · KB7')).toBeVisible()
+  await page.getByText('Front desk').click()
+  await page.getByLabel('Filter batches by sport').selectOption('Badminton')
+  await expect(page.locator('aside button')).toHaveCount(2)
+  await expect(page.getByText('Badminton Tester')).toBeVisible()
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.getByLabel('Choose batch').selectOption('KB14')
+  await expect(page.locator('.roster h2')).toContainText('Volleyball Evening')
+})

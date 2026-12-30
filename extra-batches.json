@@ -1,0 +1,90 @@
+[
+  {
+    "id": "KB7",
+    "sport": "Badminton",
+    "name": "Badminton basics",
+    "venue": "Vijay Nagar",
+    "days": ["Tue", "Thu", "Sat"],
+    "starts": "07:00",
+    "ends": "08:00",
+    "places": 8,
+    "monthly_fee_inr": 1500
+  },
+  {
+    "id": "KB8",
+    "sport": "Badminton",
+    "name": "Badminton doubles",
+    "venue": "Palasia",
+    "days": ["Mon", "Wed", "Fri"],
+    "starts": "18:00",
+    "ends": "19:00",
+    "places": 8,
+    "monthly_fee_inr": 1900
+  },
+  {
+    "id": "KB9",
+    "sport": "Basketball",
+    "name": "Basketball juniors",
+    "venue": "Rau",
+    "days": ["Mon", "Wed", "Fri"],
+    "starts": "06:30",
+    "ends": "07:30",
+    "places": 12,
+    "monthly_fee_inr": 1600
+  },
+  {
+    "id": "KB10",
+    "sport": "Basketball",
+    "name": "Basketball seniors",
+    "venue": "Vijay Nagar",
+    "days": ["Tue", "Thu"],
+    "starts": "18:30",
+    "ends": "20:00",
+    "places": 10,
+    "monthly_fee_inr": 2100
+  },
+  {
+    "id": "KB11",
+    "sport": "Tennis",
+    "name": "Tennis beginners",
+    "venue": "Palasia",
+    "days": ["Mon", "Wed"],
+    "starts": "07:30",
+    "ends": "08:30",
+    "places": 6,
+    "monthly_fee_inr": 2000
+  },
+  {
+    "id": "KB12",
+    "sport": "Tennis",
+    "name": "Weekend tennis",
+    "venue": "Rau",
+    "days": ["Sat", "Sun"],
+    "starts": "16:30",
+    "ends": "18:00",
+    "places": 8,
+    "monthly_fee_inr": 2400
+  },
+  {
+    "id": "KB13",
+    "sport": "Volleyball",
+    "name": "Volleyball juniors",
+    "venue": "Vijay Nagar",
+    "days": ["Sat", "Sun"],
+    "starts": "08:30",
+    "ends": "09:30",
+    "places": 12,
+    "monthly_fee_inr": 1400
+  },
+  {
+    "id": "KB14",
+    "sport": "Volleyball",
+    "name": "Volleyball evening",
+    "venue": "Palasia",
+    "days": ["Tue", "Thu", "Sat"],
+    "starts": "17:00",
+    "ends": "18:30",
+    "places": 14,
+    "monthly_fee_inr": 1700
+  }
+]

@@ -1,3 +1,4 @@
+import { sportById } from './catalogue.js'
 import { transaction } from './database.js'
 import { DAY, InputError, instant, iso, monthOf, nextFeeCheck, startOfMonth } from './time.js'
 
@@ -188,7 +189,7 @@ export function createBooking(db, { requestClock = false, now = Date.now } = {})
       return run(null, (at) => ({
         at: iso(at),
         batches: courses.map((b) => {
-          const view = snapshot(b, at)
+          const view = { ...snapshot(b, at), sport: sportById.get(b.id) }
           if (desk) return view
           const { members, waiting, offers, ...course } = view
           return {

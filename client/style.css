@@ -318,6 +318,9 @@ main.container {
   color: white;
   border-color: var(--ink);
 }
+.sports .chip {
+  padding-inline: clamp(10px, 1vw, 16px);
+}
 .sports .chip:first-child svg {
   width: 17px;
   height: 17px;
@@ -669,6 +672,25 @@ aside {
 aside {
   padding: 12px;
 }
+.desk-sport {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f8f9f6;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 650;
+  margin-bottom: 9px;
+  cursor: pointer;
+}
+.course-list {
+  max-height: clamp(350px, calc(100dvh - 322px), 738px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.course:focus-visible {
+  outline-offset: -3px;
+}
 aside h3 {
   display: flex;
   gap: 10px;
@@ -1006,6 +1028,27 @@ legend {
   text-align: center;
 }
 
+@media (min-width: 761px) and (max-width: 1180px) {
+  .toolbar,
+  .sports,
+  .tools {
+    gap: 6px;
+  }
+  .toolbar .chip {
+    padding: 0 10px;
+    gap: 5px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1020px) {
+  .toolbar .sports svg,
+  .toolbar .filter span {
+    display: none;
+  }
+  .toolbar .chip {
+    padding: 0 9px;
+  }
+}
 @media (max-width: 1140px) {
   .container {
     width: 93%;
@@ -1206,13 +1249,25 @@ legend {
   }
   .toolbar {
     margin: 18px 0 16px;
-    gap: 6px;
+    display: grid;
+    grid-template-columns: 1.08fr 1.08fr 0.88fr 1fr;
+    gap: 7px;
   }
   .tools {
-    gap: 6px;
+    grid-area: 1 / 4;
+  }
+  .toolbar .filter {
+    width: 100%;
   }
   .sports {
-    gap: 6px;
+    display: contents;
+  }
+  .toolbar .chip {
+    padding: 0 2px;
+    gap: 4px;
+  }
+  .toolbar .sports .chip {
+    min-width: 0;
   }
   .chip {
     padding: 0 12px;
@@ -1220,7 +1275,6 @@ legend {
     min-height: 40px;
     gap: 6px;
   }
-  .filter span,
   .view {
     display: none;
   }
@@ -1376,8 +1430,22 @@ legend {
     width: 16px;
     height: 16px;
   }
-  .sports .chip:first-child svg {
+  .sports .chip svg {
     display: none;
+  }
+  .toolbar .chip {
+    font-size: clamp(11.5px, 3.28vw, 14px);
+  }
+  .toolbar {
+    gap: 6px;
+  }
+  .tools .filter {
+    position: relative;
+  }
+  .tools b {
+    position: absolute;
+    right: -5px;
+    top: -6px;
   }
   .page-footer {
     font-size: 12px;
@@ -1399,10 +1467,11 @@ legend {
     padding: 0 9px;
     font-size: 12px;
   }
-  .tools b {
-    position: absolute;
-    right: 10px;
-    transform: translateY(-15px);
+  .toolbar {
+    gap: 4px;
+  }
+  .toolbar .chip {
+    letter-spacing: -0.35px;
   }
   .hero h1 {
     font-size: 35px;
